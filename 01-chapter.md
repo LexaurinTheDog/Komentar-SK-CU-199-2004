@@ -67,6 +67,12 @@ Odsek 1 vymenúva tri formy výkonu colného dohľadu. Colné formality (písm. 
 
 Odsek 2 rieši otázku odborného preskúmania odobratých vzoriek tovaru. Colný orgán síce má právomoc vzorky odoberať (túto právomoc pri kontrole po prepustení výslovne priznáva napríklad § 12 ods. 7), samotnú analytickú a laboratórnu činnosť však nevykonáva sám — zveruje ju špecializovanému laboratóriu alebo zariadeniu iného štátneho orgánu či právnickej osoby. Ide o praktické riešenie, ktoré rešpektuje, že colné orgány spravidla nedisponujú vlastnou laboratórnou kapacitou na chemickú, technickú či inú odbornú analýzu tovaru (napríklad pri určovaní sadzobného zaradenia zložitých chemických zmesí, textilných materiálov alebo pri overovaní pravosti a kvality tovaru). Výsledky takejto analýzy následne slúžia ako podklad pre rozhodnutie colného orgánu o sadzobnom zaradení, pôvode, hodnote alebo inej vlastnosti tovaru relevantnej pre colné konanie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžfk/43/2017](https://obcan.justice.sk/content/public/item/029a7dfd-694e-4539-ad8a-daabf621f910) — 28. 3. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžfk-43-2017.md)
+  > „Kasačný súd ďalej uvádza, že skutočnosť, že v colnom konaní došlo najskôr k právoplatnému rozhodnutiu o prepustení tovaru do navrhovaného colného režimu nespôsobuje nemenný a trvalý stav. Kontrolou v zmysle § 3 ods. 2 písm. c/ zákona č. 199/2004 Z.z. prostredníctvom colného dohľadu boli zistené už vyššie uvedené skutočnosti.“
+  *Poznámka:* Rozhodnutie odkazuje na § 3 ods. 2 písm. c/ v staršom znení; súčasné znenie upravuje spôsoby výkonu colného dohľadu v § 3 ods. 1.
+
 ### § 3a
 
 **Doslovné znenie:**
